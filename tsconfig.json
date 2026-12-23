@@ -1,0 +1,1 @@
+{"compilerOptions": {"jsx": "preserve", "module": "esnext", "moduleResolution": "bundler", "esModuleInterop": true, "strict": true, "noEmit": true}, "include": ["**/*.ts", "**/*.tsx"]}
