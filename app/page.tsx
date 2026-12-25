@@ -1,1 +1,1 @@
-export default function Page(){return <main><h1>Neo Test Template 7k3</h1></main>;}
+export default function Page(){return <main><h1>Liveblocks AI Spreadsheet</h1></main>;}
